@@ -1,0 +1,5 @@
+{
+  "name": "pneumosono com Otimizador para Atendentes Médico",
+  "description": "Um assistente virtual para a clínica Pneumosono, projetado para responder a perguntas frequentes e otimizar o processo de agendamento de consultas, filtrando as solicitações iniciais dos pacientes.",
+  "requestFramePermissions": []
+}
